@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pet Products — Sadguru Pet and Vet Care Boisar</title>
+  <meta name="description" content="Browse cat and dog food products at Sadguru Pet and Vet Care, Boisar. Drools, Purepet, Kitty Yums, Canine Creek and more at MRP prices.">
+  <meta name="keywords" content="cat food Boisar, dog food Boisar, Drools Boisar, Purepet Boisar, Kitty Yums, Canine Creek, pet products Boisar">
+  <link rel="canonical" href="https://sadgurupetandvetcare.in/products.html">
+  <link rel="icon" type="image/svg+xml" href="images/favicon/paw-favicon.svg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/products.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+<!-- ═══ SALE BANNER ═══ -->
+<div id="sale-banner" role="alert"></div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="navbar-inner">
+    <a href="index.html" class="navbar-brand" aria-label="Sadguru Pet and Vet Care - Home">
+      <img src="images/logo.png" alt="Sadguru Pet and Vet Care logo" class="brand-logo">
+      <div class="brand-name">
+        🐾 Sadguru Pet and Vet Care
+        <span>Boisar, Maharashtra</span>
+      </div>
+    </a>
+    <span class="shop-status status-badge" aria-live="polite"></span>
+
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+    <ul class="navbar-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ═══ PAGE HERO ═══ -->
+<div class="products-hero">
+  <h1>Our Products</h1>
+  <p>Premium cat &amp; dog food from 7 top brands — all at genuine MRP pricing</p>
+</div>
+
+<!-- ═══ MAIN PRODUCTS SECTION ═══ -->
+<section class="section" style="padding-top:56px;">
+  <div class="container">
+
+    <!-- Animal Tabs -->
+    <div class="animal-tabs" role="tablist" aria-label="Select pet type">
+      <button class="animal-tab active" data-animal="cat" role="tab" aria-selected="true" aria-controls="products-grid">
+        <span class="tab-emoji">🐱</span>
+        <div class="tab-info">
+          <span class="tab-name">Cat Products</span>
+          <span class="tab-count">23 products</span>
+        </div>
+      </button>
+      <button class="animal-tab" data-animal="dog" role="tab" aria-selected="false" aria-controls="products-grid">
+        <span class="tab-emoji">🐶</span>
+        <div class="tab-info">
+          <span class="tab-name">Dog Products</span>
+          <span class="tab-count">17 products</span>
+        </div>
+      </button>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <!-- Search -->
+      <div class="search-box">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input
+          type="search"
+          id="product-search"
+          placeholder="Search by name or brand..."
+          aria-label="Search products"
+          autocomplete="off"
+        >
+      </div>
+
+      <!-- Brand Filters -->
+      <div class="brand-filters" role="group" aria-label="Filter by brand">
+        <button class="brand-btn active" data-brand="All">All</button>
+        <button class="brand-btn" data-brand="Drools">Drools</button>
+        <button class="brand-btn" data-brand="Purepet">Purepet</button>
+        <button class="brand-btn" data-brand="Kitty Yums">Kitty Yums</button>
+        <button class="brand-btn" data-brand="Canine Creek">Canine Creek</button>
+        <button class="brand-btn" data-brand="Let's Bite">Let's Bite</button>
+        <button class="brand-btn" data-brand="Maxi">Maxi</button>
+        <button class="brand-btn" data-brand="Baked Delights">Baked Delights</button>
+      </div>
+    </div>
+
+    <!-- Product Count -->
+    <p class="product-count" id="product-count" aria-live="polite">
+      Showing <strong>23</strong> cat products
+    </p>
+
+    <!-- Products Grid -->
+    <div id="products-section" class="products-section">
+      <div class="products-grid" id="products-grid" role="list" aria-label="Products">
+        <!-- Rendered by products.js -->
+        <div style="grid-column:1/-1;text-align:center;padding:60px 0;color:var(--text-light);">
+          <div style="font-size:2rem;margin-bottom:12px;">🐾</div>
+          <p>Loading products…</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- WhatsApp CTA -->
+    <div style="text-align:center;margin-top:56px;padding:48px 24px;background:linear-gradient(135deg,var(--primary-dark),#2a5298);border-radius:24px;">
+      <p style="color:rgba(255,255,255,0.7);margin-bottom:8px;font-size:0.9rem;">Can't find what you're looking for?</p>
+      <h3 style="color:white;margin-bottom:20px;font-family:var(--font-heading)">Ask Us on WhatsApp</h3>
+      <a href="https://wa.me/918788968395?text=Hi%2C%20I'm%20looking%20for%20a%20product%20at%20Sadguru%20Pet%20and%20Vet%20Care.%20Can%20you%20help%3F" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp">
+        💬 Chat on WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Sadguru Pet and Vet Care logo" style="background:transparent;padding:0;">
+        <div class="footer-brand-name">Sadguru Pet<br>and Vet Care</div>
+      </div>
+      <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;line-height:1.7;margin-top:4px;">
+        Boisar's trusted destination for premium pet food. Quality products, genuine brands, fair pricing.
+      </p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/sadguru_pet_and_vet_care?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+        <a href="https://wa.me/918788968395" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <div class="footer-contact-item"><span class="ci-icon">💬</span><a href="https://wa.me/918788968395" target="_blank" rel="noopener noreferrer">+91 878 896 8395</a></div>
+      <div class="footer-contact-item"><span class="ci-icon">📞</span><a href="tel:+918788968395">+91 878 896 8395</a></div>
+      <div class="footer-contact-item"><span class="ci-icon">📍</span><span>DJ Nagar, Shubhyog Housing Society, Boisar 401501</span></div>
+      <div class="footer-contact-item"><span class="ci-icon">🕐</span><span>Open daily · Closed after 9 PM</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Sadguru Pet and Vet Care. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Floating Buttons -->
+<a href="#" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/sale.js"></script>
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+<script src="js/animations.js"></script>
+</body>
+</html>

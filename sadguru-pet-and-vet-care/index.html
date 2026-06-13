@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sadguru Pet and Vet Care — Pet Shop in Boisar</title>
+  <meta name="description" content="Sadguru Pet and Vet Care is Boisar's trusted pet shop for premium cat and dog food. Drools, Purepet, Kitty Yums, Canine Creek and more. Visit us today!">
+  <link rel="icon" type="image/svg+xml" href="images/favicon/paw-favicon.svg">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"PetStore","name":"Sadguru Pet and Vet Care","address":{"@type":"PostalAddress","streetAddress":"Bldg No.2, DJ Nagar, Shop No.5, Shubhyog Housing Society","addressLocality":"Boisar","addressRegion":"Maharashtra","postalCode":"401501","addressCountry":"IN"},"telephone":"+918788968395","openingHours":"Mo-Su 08:00-21:00"}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+<style>
+/* ══════════════════════════════════════════════════
+   REAL PHOTO HOMEPAGE — warm cream light theme
+   ══════════════════════════════════════════════════ */
+:root {
+  --cream:    #faf7f2;
+  --cream2:   #f3ede0;
+  --white:    #fffef9;
+  --gold:     #f0a500;
+  --gold2:    #c47a00;
+  --navy:     #1a3a6b;
+  --navy2:    #0d2040;
+  --text:     #1c1a14;
+  --muted:    #6b6254;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  overflow-x: hidden;
+  cursor: url('images/cursor/paw-cursor.png') 16 16, auto;
+}
+a, button { cursor: url('images/cursor/paw-cursor-hover.png') 20 20, pointer; }
+img { display: block; max-width: 100%; }
+
+/* ─── HERO: Full-screen real photo background ─── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+/* Real dog photo as full-bleed hero background */
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+.hero-bg img {
+  width: 100%; height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  filter: brightness(0.72) saturate(1.1);
+}
+/* Dark gradient overlay so text is readable */
+.hero-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    105deg,
+    rgba(13,28,60,0.88) 0%,
+    rgba(13,28,60,0.72) 42%,
+    rgba(13,28,60,0.20) 75%,
+    rgba(13,28,60,0.08) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+  padding: 140px 80px 100px;
+}
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(240,165,0,0.18);
+  border: 1px solid rgba(240,165,0,0.45);
+  backdrop-filter: blur(10px);
+  border-radius: 50px;
+  padding: 7px 18px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #ffd060;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 28px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(3rem, 5.5vw, 5.2rem);
+  font-weight: 800;
+  color: #fff;
+  line-height: 1.06;
+  margin-bottom: 22px;
+  letter-spacing: -0.02em;
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--gold);
+  font-weight: 700;
+}
+.hero-desc {
+  font-size: 1.1rem;
+  color: rgba(255,255,255,0.82);
+  line-height: 1.75;
+  margin-bottom: 44px;
+  max-width: 480px;
+}
+.hero-btns { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 52px; }
+.btn-gold {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--gold); color: var(--navy2);
+  padding: 16px 36px; border-radius: 50px;
+  font-weight: 800; font-size: 0.95rem;
+  text-decoration: none; transition: all 0.25s;
+  border: 2px solid var(--gold);
+}
+.btn-gold:hover { background: #ffd060; transform: translateY(-2px); box-shadow: 0 12px 32px rgba(240,165,0,0.45); }
+.btn-outline {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(255,255,255,0.1); color: #fff;
+  padding: 16px 32px; border-radius: 50px;
+  font-weight: 600; font-size: 0.95rem;
+  text-decoration: none; transition: all 0.25s;
+  border: 2px solid rgba(255,255,255,0.4);
+  backdrop-filter: blur(8px);
+}
+.btn-outline:hover { background: rgba(255,255,255,0.2); border-color: #fff; transform: translateY(-2px); }
+
+/* Trust badges */
+.hero-trust { display: flex; gap: 28px; flex-wrap: wrap; }
+.trust-badge {
+  display: flex; align-items: center; gap: 8px;
+  color: rgba(255,255,255,0.82); font-size: 0.82rem; font-weight: 600;
+}
+.trust-badge .dot {
+  width: 8px; height: 8px; border-radius: 50%;
+  background: var(--gold); flex-shrink: 0;
+}
+
+/* Scroll indicator */
+.scroll-cue {
+  position: absolute;
+  bottom: 36px; left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex; flex-direction: column; align-items: center; gap: 8px;
+  color: rgba(255,255,255,0.5);
+  font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase;
+  animation: scrollBounce 2s ease-in-out infinite;
+}
+.scroll-cue svg { width: 20px; height: 20px; stroke: rgba(255,255,255,0.5); fill: none; stroke-width: 2; }
+@keyframes scrollBounce { 0%,100%{transform:translateX(-50%) translateY(0)} 50%{transform:translateX(-50%) translateY(8px)} }
+
+/* ─── TRUST STRIP ─── */
+.trust-strip { background: var(--navy2); padding: 20px 0; }
+.trust-inner {
+  max-width: 1100px; margin: 0 auto; padding: 0 32px;
+  display: flex; align-items: center; justify-content: center;
+  gap: 48px; flex-wrap: wrap;
+}
+.t-item { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,0.8); font-size: 0.83rem; font-weight: 600; }
+.t-item span:first-child { font-size: 1.1rem; }
+.t-sep { width: 1px; height: 28px; background: rgba(255,255,255,0.12); }
+
+/* ─── SECTION COMMON ─── */
+.section { padding: 96px 0; }
+.container { max-width: 1160px; margin: 0 auto; padding: 0 40px; }
+.eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold2); margin-bottom: 12px; display: block; }
+.sec-title { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(2rem, 3.5vw, 3rem); font-weight: 800; color: var(--navy); line-height: 1.12; margin-bottom: 14px; letter-spacing: -0.02em; }
+.sec-sub { color: var(--muted); font-size: 1rem; line-height: 1.72; max-width: 480px; }
+.gold-bar { width: 48px; height: 3.5px; background: var(--gold); border-radius: 2px; margin-top: 22px; }
+
+/* ─── PET SELECTOR: split horizontal cards with REAL photos ─── */
+.pets-section { background: var(--white); padding: 96px 0; }
+.pets-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 52px; }
+
+.pet-card {
+  position: relative; border-radius: 24px; overflow: hidden;
+  text-decoration: none; color: inherit;
+  box-shadow: 0 8px 40px rgba(26,58,107,0.12);
+  transition: transform 0.4s cubic-bezier(.34,1.4,.64,1), box-shadow 0.4s;
+  height: 520px; display: block;
+}
+.pet-card:hover { transform: translateY(-12px) scale(1.015); box-shadow: 0 32px 80px rgba(26,58,107,0.22); }
+
+/* REAL photo fills the card */
+.pet-card-photo {
+  position: absolute; inset: 0;
+}
+.pet-card-photo img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform 0.6s ease;
+  object-position: center 20%;
+}
+.pet-card:hover .pet-card-photo img { transform: scale(1.07); }
+
+/* Gradient overlay from bottom */
+.pet-card-overlay {
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.05) 0%,
+    rgba(0,0,0,0.08) 45%,
+    rgba(13,28,60,0.82) 75%,
+    rgba(13,28,60,0.96) 100%
+  );
+}
+
+/* Content at the bottom */
+.pet-card-body {
+  position: absolute; bottom: 0; left: 0; right: 0;
+  padding: 32px 32px 36px;
+  z-index: 2;
+}
+.pet-card-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 2rem; font-weight: 800;
+  color: #fff; display: block; margin-bottom: 6px;
+}
+.pet-card-brands { font-size: 0.8rem; color: rgba(255,255,255,0.6); margin-bottom: 20px; display: block; line-height: 1.6; }
+.pet-card-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--gold); color: var(--navy2);
+  padding: 12px 26px; border-radius: 50px;
+  font-size: 0.88rem; font-weight: 800;
+  transition: all 0.25s;
+}
+.pet-card:hover .pet-card-btn { background: #ffd060; transform: translateX(4px); }
+
+/* Badge top-right */
+.pet-badge {
+  position: absolute; top: 20px; right: 20px;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(8px);
+  border-radius: 50px; padding: 6px 16px;
+  font-size: 0.72rem; font-weight: 800;
+  color: var(--navy); letter-spacing: 0.06em; text-transform: uppercase;
+  z-index: 2;
+}
+
+/* ─── STATS ─── */
+.stats-section { background: var(--navy); padding: 0; }
+.stats-inner { display: grid; grid-template-columns: repeat(3,1fr); }
+.stat-block {
+  padding: 60px 40px; text-align: center;
+  border-right: 1px solid rgba(255,255,255,0.08);
+  position: relative; overflow: hidden;
+}
+.stat-block:last-child { border-right: none; }
+.stat-block::before {
+  content: '';
+  position: absolute; inset: 0;
+  background: radial-gradient(ellipse at 50% 100%, rgba(240,165,0,0.06), transparent 70%);
+}
+.stat-emoji { font-size: 2.2rem; display: block; margin-bottom: 16px; }
+.stat-num {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(3rem, 5vw, 4.5rem); font-weight: 800;
+  color: var(--gold); line-height: 1; margin-bottom: 8px; display: block;
+}
+.stat-lbl { font-size: 0.9rem; color: rgba(255,255,255,0.65); font-weight: 500; }
+
+/* ─── BRANDS ─── */
+.brands-section { background: var(--cream2); padding: 72px 0; overflow: hidden; }
+.marquee-wrapper { overflow: hidden; margin-top: 44px; }
+.marquee-track {
+  display: flex; width: max-content;
+  animation: marquee 28s linear infinite;
+}
+@keyframes marquee { 0%{transform:translateX(0)} 100%{transform:translateX(-50%)} }
+.marquee-wrapper:hover .marquee-track { animation-play-state: paused; }
+.m-pill {
+  display: flex; align-items: center; gap: 12px;
+  background: var(--white); border: 1.5px solid rgba(26,58,107,0.1);
+  border-radius: 50px; padding: 14px 30px; margin: 0 10px;
+  white-space: nowrap; font-weight: 700; font-size: 0.9rem;
+  color: var(--navy); box-shadow: 0 2px 12px rgba(26,58,107,0.06);
+  transition: border-color 0.3s, transform 0.3s;
+}
+.m-pill:hover { border-color: var(--gold); transform: translateY(-3px); }
+.m-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); flex-shrink: 0; }
+
+/* ─── SALE SECTION: real photo + big type ─── */
+#sale-section {
+  display: none;
+  position: relative;
+  overflow: hidden;
+  min-height: 500px;
+}
+.sale-photo-bg {
+  position: absolute; inset: 0;
+}
+.sale-photo-bg img {
+  width: 100%; height: 100%; object-fit: cover;
+  object-position: center 25%;
+  filter: brightness(1) saturate(2.5) contrast(1.2);
+}
+.sale-photo-bg::after {
+  content: '';
+  position: absolute; inset: 0;
+  background: linear-gradient(
+    100deg,
+    rgba(175, 193, 231, 0.95) 0%,
+    rgba(13,28,60,0.88) 50%,
+    rgba(13,28,60,0.6) 80%,
+    rgba(13,28,60,0.35) 100%
+  );
+}
+.sale-body {
+  position: relative; z-index: 2;
+  display: grid; grid-template-columns: 1fr 1fr;
+  min-height: 500px; align-items: center;
+}
+.sale-copy { padding: 70px 56px 70px 80px; }
+.sale-eyebrow {
+  font-size: 0.7rem; font-weight: 800; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gold);
+  display: flex; align-items: center; gap: 12px; margin-bottom: 20px;
+}
+.sale-eyebrow::after { content:''; flex:1; height:1px; background:rgba(240,165,0,0.3); max-width:80px; }
+.sale-headline {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(1.6rem, 3vw, 2.6rem); font-weight: 400;
+  font-style: italic; color: rgba(255,255,255,0.9);
+  line-height: 1.2; margin-bottom: 10px;
+}
+.sale-big {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(5rem, 10vw, 9rem); font-weight: 800;
+  color: var(--gold); line-height: 0.9; margin-bottom: 16px;
+  display: block; letter-spacing: -0.03em;
+  animation: goldGlow 3s ease-in-out infinite;
+}
+@keyframes goldGlow { 0%,100%{text-shadow:0 0 30px rgba(240,165,0,0.2)} 50%{text-shadow:0 0 70px rgba(240,165,0,0.55)} }
+.sale-valid { color: rgba(255,255,255,0.5); font-size: 0.88rem; margin-bottom: 36px; }
+.sale-cta-btn {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: var(--gold); color: var(--navy2);
+  padding: 16px 38px; border-radius: 50px;
+  font-weight: 800; font-size: 0.95rem;
+  text-decoration: none; transition: all 0.25s;
+}
+.sale-cta-btn:hover { background: #ffd060; transform: translateY(-2px); box-shadow: 0 12px 32px rgba(240,165,0,0.4); }
+
+/* Sale right side — real animal photos side by side */
+.sale-photos { display: flex; align-items: flex-end; justify-content: center; gap: 16px; padding: 40px 60px 0 20px; height: 100%; }
+.sale-pet-pic {
+  border-radius: 20px; overflow: hidden;
+  width: 48%; aspect-ratio: 3/4;
+  box-shadow: 0 20px 60px rgba(0,0,0,0.5);
+  border: 3px solid rgba(240,165,0,0.3);
+  animation: saleFloat 6s ease-in-out infinite;
+  position: relative; bottom: 0;
+}
+.sale-pet-pic:last-child { animation-delay: 1.2s; animation-direction: reverse; }
+.sale-pet-pic img { width: 100%; height: 100%; object-fit: cover; object-position: center 10%; }
+
+@keyframes saleFloat { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-14px)} }
+
+/* ─── GALLERY ─── */
+.gallery-section { background: var(--cream); padding: 96px 0; }
+.gallery-mosaic {
+  display: grid;
+  grid-template-columns: 1.65fr 1fr 1fr;
+  grid-template-rows: 280px 280px;
+  gap: 14px;
+  margin-top: 52px;
+  border-radius: 24px;
+  overflow: hidden;
+}
+.g-tile { overflow: hidden; position: relative; }
+.g-tile img { width:100%; height:100%; object-fit:cover; transition:transform 0.55s ease; display:block; }
+.g-tile:hover img { transform:scale(1.07); }
+.g-tile--tall { grid-row: span 2; }
+.g-label {
+  position:absolute; bottom:0; left:0; right:0;
+  background:linear-gradient(transparent,rgba(13,28,60,0.75));
+  color:#fff; padding:28px 16px 14px;
+  font-size:0.78rem; font-weight:700; letter-spacing:0.07em; text-transform:uppercase;
+  opacity:0; transition:opacity 0.3s;
+}
+.g-tile:hover .g-label { opacity:1; }
+.gallery-cta { text-align:center; margin-top:40px; }
+.btn-navy {
+  display:inline-flex; align-items:center; gap:8px;
+  background:var(--navy); color:#fff;
+  padding:15px 36px; border-radius:50px;
+  font-weight:700; font-size:0.92rem;
+  text-decoration:none; transition:all 0.25s;
+  border:2px solid var(--navy);
+}
+.btn-navy:hover { background:var(--gold); border-color:var(--gold); color:var(--navy2); transform:translateY(-2px); }
+
+/* ─── WHY US ─── */
+.why-section { background: var(--white); padding: 96px 0; }
+.why-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:22px; margin-top:52px; }
+.why-card {
+  background:var(--cream); border:1.5px solid rgba(26,58,107,0.07);
+  border-radius:20px; padding:36px 24px; text-align:center;
+  transition:all 0.35s cubic-bezier(.34,1.2,.64,1);
+}
+.why-card:hover { transform:translateY(-8px); border-color:var(--gold); box-shadow:0 20px 50px rgba(26,58,107,0.1); background:#fff; }
+.why-ring {
+  width:62px; height:62px;
+  background:linear-gradient(135deg,rgba(240,165,0,0.14),rgba(240,165,0,0.05));
+  border:2px solid rgba(240,165,0,0.22);
+  border-radius:50%; display:flex; align-items:center; justify-content:center;
+  font-size:1.7rem; margin:0 auto 18px;
+}
+.why-card h4 { font-family:'Playfair Display',Georgia,serif; font-size:1.05rem; font-weight:700; color:var(--navy); margin-bottom:10px; }
+.why-card p { font-size:0.87rem; color:var(--muted); line-height:1.72; }
+
+/* ─── RESPONSIVE ─── */
+@media(max-width:900px){
+  .hero-content{padding:120px 40px 80px;}
+  .pets-grid{grid-template-columns:1fr;}
+  .pet-card{height:420px;}
+  .sale-body{grid-template-columns:1fr;}
+  .sale-photos{display:none;}
+}
+@media(max-width:768px){
+  .stats-inner{grid-template-columns:1fr;}
+  .stat-block{border-right:none;border-bottom:1px solid rgba(255,255,255,0.08);}
+  .why-grid{grid-template-columns:1fr 1fr;gap:16px;}
+  .gallery-mosaic{grid-template-columns:1fr 1fr;grid-template-rows:200px 200px 200px;}
+  .g-tile--tall{grid-row:span 1;}
+  .trust-inner{gap:20px;} .t-sep{display:none;}
+  .hero-content{padding:100px 24px 60px;}
+  .hero h1{font-size:2.6rem;}
+  .hero-btns{flex-direction:column;} .btn-gold,.btn-outline{justify-content:center;}
+  .sale-copy{padding:48px 24px;}
+}
+@media(max-width:480px){
+  .why-grid{grid-template-columns:1fr;}
+  .hero h1{font-size:2.2rem;}
+}
+</style>
+</head>
+<body>
+
+<div id="sale-banner" role="alert"></div>
+
+<!-- ════ NAVBAR ════ -->
+<nav id="navbar" role="navigation" aria-label="Main navigation">
+  <div class="navbar-inner">
+    <a href="index.html" class="navbar-brand">
+      <img src="images/logo.png" alt="Sadguru Pet and Vet Care" class="brand-logo">
+      <div class="brand-name">🐾 Sadguru Pet and Vet Care<span>Boisar, Maharashtra</span></div>
+    </a>
+    <span class="shop-status status-badge" aria-live="polite"></span>
+    <button class="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="navbar-links" role="list">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ════ HERO: Real dog photo fullscreen background ════ -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-bg">
+    <!-- Real puppy/dog photo as full-bleed background -->
+    <img src="images/animals/puppy.jpg" alt="Adorable golden puppy" loading="eager">
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-kicker">🏪 Pet Shop · Boisar, Maharashtra</div>
+    <h1>
+      Premium food<br>for your <em>beloved</em><br>pets.
+    </h1>
+    <p class="hero-desc">
+      Drools, Purepet, Kitty Yums, Canine Creek &amp; more — genuine brands
+      at honest MRP pricing. Visit our shop in Boisar today.
+    </p>
+    <div class="hero-btns">
+      <a href="products.html" class="btn-gold">🛍️ Browse Products</a>
+      <a href="contact.html" class="btn-outline">📍 Find Our Shop</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-badge"><div class="dot"></div>100% Genuine</div>
+      <div class="trust-badge"><div class="dot"></div>Always MRP</div>
+      <div class="trust-badge"><div class="dot"></div>40+ Products</div>
+      <div class="trust-badge"><div class="dot"></div>7 Top Brands</div>
+    </div>
+  </div>
+
+  <div class="scroll-cue">
+    <svg viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg>
+    Scroll
+  </div>
+</section>
+
+<!-- ════ TRUST STRIP ════ -->
+<div class="trust-strip">
+  <div class="trust-inner">
+    <div class="t-item"><span>🚫</span>No Home Delivery — Visit in store</div>
+    <div class="t-sep"></div>
+    <div class="t-item"><span>🏷️</span>Always MRP — No overcharging</div>
+    <div class="t-sep"></div>
+    <div class="t-item"><span>✅</span>100% Genuine Branded Products</div>
+    <div class="t-sep"></div>
+    <div class="t-item"><span>📍</span>DJ Nagar, Boisar · Open till 9 PM</div>
+  </div>
+</div>
+
+<!-- ════ SHOP BY PET: Real photos ════ -->
+<section class="pets-section fade-up" aria-labelledby="pets-heading">
+  <div class="container">
+    <span class="eyebrow">Browse by Category</span>
+    <h2 class="sec-title" id="pets-heading">Shop by your<br>favourite pet.</h2>
+    <p class="sec-sub">Carefully selected food from India's top pet nutrition brands.</p>
+    <div class="gold-bar"></div>
+
+    <div class="pets-grid">
+      <!-- CAT card — real tabby cat photo -->
+      <a href="products.html#cat" class="pet-card" aria-label="Browse 23 cat products">
+        <div class="pet-card-photo">
+          <img src="images/animals/Cat Product.jpg" alt="Beautiful tabby cat looking at camera" loading="lazy">
+        </div>
+        <div class="pet-card-overlay"></div>
+        <div class="pet-badge">23 PRODUCTS</div>
+        <div class="pet-card-body">
+          <span class="pet-card-title">🐱 Cat Food</span>
+          <span class="pet-card-brands">Kitty Yums · Purepet · Let's Bite · Drools · Maxi</span>
+          <span class="pet-card-btn">Shop Cat Products →</span>
+        </div>
+      </a>
+
+      <!-- DOG card — real golden retriever photo -->
+      <a href="products.html#dog" class="pet-card" aria-label="Browse 17 dog products">
+        <div class="pet-card-photo">
+          <img src="images/animals/Home puppy.jpeg" alt="Cute golden retriever dog" loading="lazy">
+        </div>
+        <div class="pet-card-overlay"></div>
+        <div class="pet-badge">17 PRODUCTS</div>
+        <div class="pet-card-body">
+          <span class="pet-card-title">🐶 Dog Food</span>
+          <span class="pet-card-brands">Canine Creek · Drools · Purepet · Maxi · Baked Delights</span>
+          <span class="pet-card-btn">Shop Dog Products →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ════ STATS ════ -->
+<div class="stats-section">
+  <div class="stats-inner">
+    <div class="stat-block fade-up">
+      <span class="stat-emoji">🛍️</span>
+      <span class="stat-num" data-count="40" data-suffix="+">0</span>
+      <span class="stat-lbl">Products Available</span>
+    </div>
+    <div class="stat-block fade-up fade-up-delay-2">
+      <span class="stat-emoji">🏅</span>
+      <span class="stat-num" data-count="7">0</span>
+      <span class="stat-lbl">Top Brands Stocked</span>
+    </div>
+    <div class="stat-block fade-up fade-up-delay-3">
+      <span class="stat-emoji">✅</span>
+      <span class="stat-num" data-count="100" data-suffix="%">0</span>
+      <span class="stat-lbl">Genuine Products</span>
+    </div>
+  </div>
+</div>
+
+<!-- ════ BRANDS ════ -->
+<section class="brands-section">
+  <div class="container">
+    <div class="fade-up">
+      <span class="eyebrow">Our Partners</span>
+      <h2 class="sec-title">Brands we stock.</h2>
+      <div class="gold-bar"></div>
+    </div>
+  </div>
+  <div class="marquee-wrapper" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="m-pill"><span class="m-dot"></span>🦴 Drools</div>
+      <div class="m-pill"><span class="m-dot"></span>🐾 Purepet</div>
+      <div class="m-pill"><span class="m-dot"></span>🐱 Kitty Yums</div>
+      <div class="m-pill"><span class="m-dot"></span>🐕 Canine Creek</div>
+      <div class="m-pill"><span class="m-dot"></span>🍖 Let's Bite</div>
+      <div class="m-pill"><span class="m-dot"></span>💪 Maxi</div>
+      <div class="m-pill"><span class="m-dot"></span>🥐 Baked Delights</div>
+      <div class="m-pill"><span class="m-dot"></span>🦴 Drools</div>
+      <div class="m-pill"><span class="m-dot"></span>🐾 Purepet</div>
+      <div class="m-pill"><span class="m-dot"></span>🐱 Kitty Yums</div>
+      <div class="m-pill"><span class="m-dot"></span>🐕 Canine Creek</div>
+      <div class="m-pill"><span class="m-dot"></span>🍖 Let's Bite</div>
+      <div class="m-pill"><span class="m-dot"></span>💪 Maxi</div>
+      <div class="m-pill"><span class="m-dot"></span>🥐 Baked Delights</div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ SALE SECTION: Real photos ════ -->
+<section id="sale-section" aria-label="Current sale">
+  <!-- Real cat photo as blurred background -->
+  <div class="sale-photo-bg">
+    <img src="images/animals/Background.png" alt="" aria-hidden="true" loading="lazy">
+  </div>
+  <div class="sale-body container" style="max-width:100%;padding:0;">
+    <div class="sale-copy" style="max-width:700px;padding-left:clamp(24px,6vw,80px);">
+      <div class="sale-eyebrow">🎊 Limited Time Offer</div>
+      <div class="sale-headline" id="sale-section-title">Special Sale on selected products!</div>
+      <span class="sale-big" id="sale-section-discount">20% OFF</span>
+      <div class="sale-valid" id="sale-section-valid">Valid till: 31 Dec 2025</div>
+      <a href="products.html" class="sale-cta-btn">🛍️ Shop Now →</a>
+    </div>
+    <!-- Real cat + dog photos side by side -->
+    <div class="sale-photos" aria-hidden="true">
+      <div class="sale-pet-pic">
+        <img src="images/animals/Cat sale Banner.png" alt="Egyptian cat" loading="lazy">
+      </div>
+      <div class="sale-pet-pic">
+        <img src="images/animals/Dog Sale.png" alt="Newfoundland dog" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ SHOP GALLERY ════ -->
+<section class="gallery-section fade-up" aria-labelledby="gallery-heading">
+  <div class="container">
+    <span class="eyebrow">Come See Us</span>
+    <h2 class="sec-title" id="gallery-heading">Visit our shop<br>in Boisar.</h2>
+    <p class="sec-sub">Well-stocked shelves, genuine products, friendly service at DJ Nagar.</p>
+    <div class="gold-bar"></div>
+
+    <div class="gallery-mosaic">
+      <div class="g-tile g-tile--tall">
+        <img src="images/shop/exterior.jpg" alt="Sadguru Pet and Vet Care shop exterior" loading="lazy">
+        <div class="g-label">Our Shop — DJ Nagar</div>
+      </div>
+      <div class="g-tile">
+        <img src="images/shop/interior-1.jpg" alt="Inside Sadguru Pet and Vet Care" loading="lazy">
+        <div class="g-label">Inside the Store</div>
+      </div>
+      <div class="g-tile">
+        <img src="images/shop/interior-2.jpg" alt="Branded pet food on shelves" loading="lazy">
+        <div class="g-label">Premium Brands</div>
+      </div>
+      <div class="g-tile">
+        <img src="images/shop/interior-3.jpg" alt="Shelf stocked with cat food" loading="lazy">
+        <div class="g-label">Cat Food Range</div>
+      </div>
+      <div class="g-tile">
+        <img src="images/shop/interior-4.jpg" alt="Dog food selection" loading="lazy">
+        <div class="g-label">Dog Food Range</div>
+      </div>
+    </div>
+    <div class="gallery-cta">
+      <a href="https://maps.app.goo.gl/MLnNLGMY3tjypUud9" target="_blank" rel="noopener noreferrer" class="btn-navy">
+        📍 Get Directions on Google Maps
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ════ WHY US ════ -->
+<section class="why-section" aria-labelledby="why-heading">
+  <div class="container">
+    <div class="fade-up" style="text-align:center">
+      <span class="eyebrow">Our Promise</span>
+      <h2 class="sec-title" id="why-heading" style="text-align:center">Why visit us?</h2>
+      <div class="gold-bar" style="margin:20px auto 0"></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up fade-up-delay-1">
+        <div class="why-ring">🏷️</div>
+        <h4>Always MRP</h4>
+        <p>No hidden charges, no overpricing. Every product sold at the printed MRP — guaranteed.</p>
+      </div>
+      <div class="why-card fade-up fade-up-delay-2">
+        <div class="why-ring">✅</div>
+        <h4>Genuine Products</h4>
+        <p>100% authentic branded pet food from authorized distributors only. No counterfeits.</p>
+      </div>
+      <div class="why-card fade-up fade-up-delay-3">
+        <div class="why-ring">🐾</div>
+        <h4>Expert Advice</h4>
+        <p>Knowledgeable staff to help you choose the right food for your pet's age and breed.</p>
+      </div>
+      <div class="why-card fade-up fade-up-delay-4">
+        <div class="why-ring">📍</div>
+        <h4>Easy to Find</h4>
+        <p>Located at Shubhyog Housing Society, DJ Nagar, Boisar — accessible from anywhere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ════ FOOTER ════ -->
+<footer class="footer" role="contentinfo">
+  <div class="footer-grid">
+    <div class="footer-col">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Sadguru Pet and Vet Care" style="background:transparent;padding:0;">
+        <div class="footer-brand-name">Sadguru Pet<br>and Vet Care</div>
+      </div>
+      <p style="color:rgba(255,255,255,0.6);font-size:0.85rem;line-height:1.7;margin-top:8px;">Boisar's trusted destination for premium pet food.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/sadguru_pet_and_vet_care?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" aria-label="Instagram">📷</a>
+        <a href="https://wa.me/918788968395" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">💬</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Quick Links</h4>
+      <nav class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+    <div class="footer-col">
+      <h4>Contact Us</h4>
+      <div class="footer-contact-item"><span class="ci-icon">💬</span><a href="https://wa.me/918788968395" target="_blank" rel="noopener noreferrer">+91 878 896 8395 (WhatsApp)</a></div>
+      <div class="footer-contact-item"><span class="ci-icon">📞</span><a href="tel:+918788968395">+91 878 896 8395</a></div>
+      <div class="footer-contact-item"><span class="ci-icon">📍</span><span>Bldg No.2, DJ Nagar, Shop No.5, Shubhyog Housing Society, Boisar-Tarapur Rd, MH 401501</span></div>
+      <div class="footer-contact-item"><span class="ci-icon">🕐</span><span>Open daily · Closed after 9 PM</span></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Sadguru Pet and Vet Care. All rights reserved. | Made with 🐾 for pet lovers in Boisar</p>
+  </div>
+</footer>
+
+<a href="https://wa.me/918788968395?text=Hi%2C%20I%20would%20like%20to%20enquire%20about%20your%20pet%20products." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+<button id="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="js/sale.js"></script>
+<script src="js/main.js"></script>
+<script src="js/animations.js"></script>
+</body>
+</html>
